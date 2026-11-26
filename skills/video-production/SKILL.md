@@ -1,6 +1,6 @@
 ---
 name: video-production
-description: Produce, edit, and render video with Remotion, Blender, and FFmpeg. Use for 制作视频、动效短片、产品演示、录屏剪辑、配音字幕、三维转台, or when exporting or troubleshooting a video deliverable.
+description: Produce, edit, and render video with Remotion, Blender, and FFmpeg. Use for 制作视频、AI 漫剧、动效短片、产品演示、录屏剪辑、配音字幕、三维转台, or when exporting or troubleshooting a video deliverable.
 ---
 
 # 视频制作
@@ -9,7 +9,8 @@ description: Produce, edit, and render video with Remotion, Blender, and FFmpeg.
 
 ## 选择工具
 
-- 尊重用户指定的工具和现有工程。制作字幕、图解、数据动画、界面演示及录屏剪辑时，优先读 [Remotion 工作流](references/remotion.md)。
+- 制作 AI 漫剧、沙雕漫剧或动态漫画时，优先读 [漫剧本机工作流](references/comic-drama.md)。有本机配置时默认复用已安装的 Blender、MOSS-TTS Local-Transformer v1.5 和 Stable Audio 3.0 Medium。用户指定的工具和交付要求优先。
+- 制作字幕、图解、数据动画、界面演示及录屏剪辑时，优先读 [Remotion 工作流](references/remotion.md)。沿用现有工程的时间线和素材组织方式。
 - 需要真实几何体、材质、光照、产品转台或三维运镜时，读 [Blender 工作流](references/blender.md)。混合项目可以先用 Blender 渲染镜头，再在 Remotion 编排字幕、旁白和转场。
 - 只有已有素材的裁剪、缩放、拼接、换轨或格式转换时，直接用 FFmpeg。写实生成镜头可作为时间线素材，按用户指定的服务和素材边界处理付费调用、上传和发布。
 

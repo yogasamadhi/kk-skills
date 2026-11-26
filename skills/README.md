@@ -22,4 +22,4 @@
 | [product-engineering-loop](product-engineering-loop/) | 闭环执行产品诊断、实现、行为与视觉验证 |
 | [supertools-project-lifecycle](supertools-project-lifecycle/) | 按目标项目的工具与渠道完成建项、验收、发布及恢复，适用于服务、软件包与离线交付 |
 | [usage-window-scheduler](usage-window-scheduler/) | 使用经济型模型在固定时间发送最小 Codex 请求，尝试启动订阅额度窗口。[安装与配置](../docs/usage-window-scheduler.md) |
-| [video-production](video-production/) | 用 Remotion 制作动效图解，用 Blender 制作三维动画，完成分镜、渲染、音轨合成和成片验收 |
+| [video-production](video-production/) | 用 Remotion 或 Blender 制作视频，含 Blender、MOSS-TTS 和 Stable Audio 的本机 AI 漫剧工作流 |
