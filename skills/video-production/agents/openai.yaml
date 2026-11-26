@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Production"
+  short_description: "Render videos with Remotion or Blender"
+  default_prompt: "使用 $video-production 制作视频，先检查关键帧，再交付成片和可编辑源码。"
