@@ -13,7 +13,7 @@ interface PlanResult {
   error: string;
 }
 
-const skill = path.resolve("skills/usage-window-scheduler");
+const skill = path.resolve("optional-tools/usage-window-scheduler");
 const temporary = await mkdtemp(path.join(os.tmpdir(), "usage-window-scheduler-"));
 const script = path.join(temporary, "standalone-skill", "scripts", "plan-schedule.ts");
 let assertions = 0;

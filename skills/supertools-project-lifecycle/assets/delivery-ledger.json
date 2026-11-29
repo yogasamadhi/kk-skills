@@ -1,0 +1,15 @@
+{
+  "title": "项目交付计划",
+  "targetStatus": "verified",
+  "declaredComplete": false,
+  "items": [
+    {
+      "id": "DEL-01",
+      "title": "验收首条业务用例",
+      "status": "planned",
+      "acceptance": ["填写用户操作和预期结果"],
+      "evidence": [],
+      "commands": []
+    }
+  ]
+}

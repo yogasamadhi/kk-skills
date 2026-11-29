@@ -2,7 +2,7 @@
 
 在计划中的工作时间之前，向 Codex 发送一次最小请求，尝试启动订阅的使用窗口。首版通过 Codex 原生定时任务实现；只包含 Codex 适配器，后续平台按独立适配器扩展。
 
-这是 [kk-skills](https://github.com/yogasamadhi/kk-skills) 的一个可独立安装的 Skill，采用仓库的 [MIT 许可证](../LICENSE)。它不会增加额度、重置正在运行的窗口，或重置周额度。
+这是 [kk-skills](https://github.com/yogasamadhi/kk-skills) 的可选工具，从 [源码目录](../optional-tools/usage-window-scheduler/) 按需安装，采用仓库的 [MIT 许可证](../LICENSE)。它不会增加额度、重置正在运行的窗口，或重置周额度。
 
 ## 默认行为
 
@@ -25,14 +25,14 @@
 在 Codex 里发一句即可安装并开启任务：
 
 ```text
-从 yogasamadhi/kk-skills 安装并启用 usage-window-scheduler，采用独立定时运行，其余使用默认配置。
+从 yogasamadhi/kk-skills 的 optional-tools/usage-window-scheduler 安装并启用用量窗口调度器，采用独立定时运行，其余使用默认配置。
 ```
 
-在当前仓库中可直接说：**安装并启用 $usage-window-scheduler，使用默认时间和便宜模型，采用独立定时运行。**
+在当前仓库中可直接说：**从本地 optional-tools/usage-window-scheduler 安装并启用用量窗口调度器，使用默认时间和便宜模型，采用独立定时运行。**
 
 Codex 会连续完成文件安装、读取时区、选择模型、创建或复用任务、回读验证。无需再发第二条“开启任务”，无需手写 JSON 或运行命令。已安装或已暂停的同名任务会被复用、按请求恢复，不会重复创建。
 
-安装成功的标准是：**Skill 已安装，而且定时任务已经 ACTIVE**。结果会显示六个时间、时区、实际模型和任务 ID。只复制了文件、调度工具不可用或创建失败，都不能算完成；会明确报告“已安装，启用受阻”及原因。完整安装入口见 [INSTALL.md](../skills/usage-window-scheduler/INSTALL.md)。
+安装成功的标准是：**Skill 已安装，而且定时任务已经 ACTIVE**。结果会显示六个时间、时区、实际模型和任务 ID。只复制了文件、调度工具不可用或创建失败，都不能算完成；会明确报告“已安装，启用受阻”及原因。完整安装入口见 [INSTALL.md](../optional-tools/usage-window-scheduler/INSTALL.md)。
 
 当前修改尚未发布到远端时，使用当前仓库安装入口；远端安装语句须在对应文件发布后使用。
 
@@ -61,17 +61,17 @@ Codex 会连续完成文件安装、读取时区、选择模型、创建或复�
 在仓库根目录运行：
 
 ```bash
-node --experimental-strip-types skills/usage-window-scheduler/scripts/plan-schedule.ts --timezone Asia/Singapore --json
+node --experimental-strip-types optional-tools/usage-window-scheduler/scripts/plan-schedule.ts --timezone Asia/Singapore --json
 ```
 
 输出时间、模型候选、原生任务字段草稿和待验证条件。没有提供已检查的任务清单时，建议动作是 `inspect`。不会把“尚未检查”当成“不存在”，也不会直接启用任务。
 
 ```bash
-node --experimental-strip-types skills/usage-window-scheduler/scripts/plan-schedule.ts --timezone Asia/Singapore --times 05:00,10:00,10:01,15:00,15:01,15:02 --json
-node --experimental-strip-types skills/usage-window-scheduler/scripts/plan-schedule.ts --help
+node --experimental-strip-types optional-tools/usage-window-scheduler/scripts/plan-schedule.ts --timezone Asia/Singapore --times 05:00,10:00,10:01,15:00,15:01,15:02 --json
+node --experimental-strip-types optional-tools/usage-window-scheduler/scripts/plan-schedule.ts --help
 ```
 
-已有任务的快照格式、去重、更新和暂停规则见 [Codex 适配器参考](../skills/usage-window-scheduler/references/codex.md)。生成器可以离开仓库独立运行，只有 TypeScript 和 Node.js 标准库依赖。
+已有任务的快照格式、去重、更新和暂停规则见 [Codex 适配器参考](../optional-tools/usage-window-scheduler/references/codex.md)。生成器可以离开仓库独立运行，只有 TypeScript 和 Node.js 标准库依赖。
 
 六个时间会分别发送一次请求，即使同小时的前一次已成功也照常运行；不会增加 05:01、05:02、10:02 或晚间请求。额外的分钟级请求用于再次尝试启动窗口，不代表六份独立额度。
 
@@ -85,7 +85,7 @@ node --experimental-strip-types skills/usage-window-scheduler/scripts/plan-sched
 
 ## 扩展与贡献
 
-下一步可为 Claude、Gemini 等平台增加适配器，但需要先验证其订阅窗口和官方自动化入口。当前传入 `--platform claude` 等未实现值会直接报错。见 [平台适配器约定](../skills/usage-window-scheduler/references/platform-adapters.md)。
+下一步可为 Claude、Gemini 等平台增加适配器，但需要先验证其订阅窗口和官方自动化入口。当前传入 `--platform claude` 等未实现值会直接报错。见 [平台适配器约定](../optional-tools/usage-window-scheduler/references/platform-adapters.md)。
 
 保持每个 Skill 自包含，确定性助手使用 TypeScript。变更后执行：
 

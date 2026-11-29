@@ -9,5 +9,5 @@
     "forceConsistentCasingInFileNames": true,
     "types": ["node"]
   },
-  "include": ["tooling/**/*.ts", "skills/**/*.ts"]
+  "include": ["tooling/**/*.ts", "skills/**/*.ts", "optional-tools/**/*.ts"]
 }

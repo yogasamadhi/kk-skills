@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma 本地设计"
+  short_description: "用 Figma 桌面本地插件创建和迭代可编辑设计"
+  default_prompt: "使用 $figma-local-design 在 Figma 桌面端通过本地插件更新已有设计稿并验证结果。"

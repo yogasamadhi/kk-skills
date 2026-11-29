@@ -14,12 +14,11 @@
 | [miniapp-release-audit](miniapp-release-audit/) | 审查微信小程序、Taro 与 uni-app 的发布前风险 |
 | [architecture-implementation-audit](architecture-implementation-audit/) | 将架构、ADR 与协议声明映射到实现、配置和测试证据 |
 | [vendor-submodule-guardian](vendor-submodule-guardian/) | 检查 submodule 路径、gitlink、固定提交和 vendor 工作树状态 |
-| [delivery-completeness-ledger](delivery-completeness-ledger/) | 用稳定任务 ID、验收标准和证据跟踪长期计划完成度 |
 | [migration-parity-keeper](migration-parity-keeper/) | 审计旧系统到新系统的功能对等与切换准备度 |
 | [agent-runtime-diagnostics](agent-runtime-diagnostics/) | 沿进程、认证、模型、推理、状态和 UI 链路诊断 Agent 可用性 |
 | [desktop-release-matrix](desktop-release-matrix/) | 按平台和架构验证桌面安装包、校验和与冒烟证据 |
 | [evidence-based-technical-decision](evidence-based-technical-decision/) | 使用项目约束、权重、官方证据与可逆性比较技术方案 |
 | [product-engineering-loop](product-engineering-loop/) | 闭环执行产品诊断、实现、行为与视觉验证 |
-| [supertools-project-lifecycle](supertools-project-lifecycle/) | 按目标项目的工具与渠道完成建项、验收、发布及恢复，适用于服务、软件包与离线交付 |
-| [usage-window-scheduler](usage-window-scheduler/) | 使用经济型模型在固定时间发送最小 Codex 请求，尝试启动订阅额度窗口。[安装与配置](../docs/usage-window-scheduler.md) |
+| [supertools-project-lifecycle](supertools-project-lifecycle/) | 按目标项目的工具与渠道完成建项、验收、发布及恢复，支持用台账追踪多阶段交付 |
 | [video-production](video-production/) | 用 Remotion 或 Blender 制作视频，含 Blender、MOSS-TTS 和 Stable Audio 的本机 AI 漫剧工作流 |
+| [figma-local-design](figma-local-design/) | 通过 Figma 桌面端的本地插件创建和迭代可编辑设计稿，支持项目级目标绑定和本机视觉验证 |

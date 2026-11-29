@@ -3,10 +3,10 @@
 在支持原生定时任务的 Codex 桌面聊天中发送：
 
 ```text
-从 yogasamadhi/kk-skills 安装并启用 usage-window-scheduler，采用独立定时运行，其余使用默认配置。
+从 yogasamadhi/kk-skills 的 optional-tools/usage-window-scheduler 安装并启用用量窗口调度器，采用独立定时运行，其余使用默认配置。
 ```
 
-如果已经在当前仓库中，发送“安装并启用 $usage-window-scheduler，使用默认时间和便宜模型，采用独立定时运行”即可。重新安装会复用已有任务。
+如果已经在当前仓库中，发送“从本地 optional-tools/usage-window-scheduler 安装并启用用量窗口调度器，使用默认时间和便宜模型，采用独立定时运行”即可。重新安装会复用已有任务。
 
 安装完成会显示：**已安装并启用**、使用的时区和模型、每天的六个时间、任务 ID。机器需要在执行时保持运行并可联网；任务不会重置已有窗口或周额度。
 

@@ -1,0 +1,42 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+window.addEventListener("message", async (event) => {
+  const message = event.data?.pluginMessage;
+  if (!message || !["claim", "report"].includes(message.type)) return;
+  const { endpoint, report, previews } = message;
+  async function write(suffix, body, contentType) {
+    const response = await fetch(endpoint + suffix, {
+      method: "POST",
+      headers: { "Content-Type": contentType },
+      body,
+    });
+    if (!response.ok) throw new Error("本机验证服务返回 HTTP " + response.status);
+  }
+  if (message.type === "claim") {
+    try {
+      await write("/claim", JSON.stringify({ runId: report.runId }), "application/json");
+      parent.postMessage({ pluginMessage: { type: "claimed" } }, "*");
+    } catch (error) {
+      parent.postMessage({ pluginMessage: { type: "claim-error", error: String(error) } }, "*");
+    }
+    return;
+  }
+  const result = { ...report, previews: [], previewErrors: [...(report.previewErrors ?? [])] };
+  for (const preview of previews) {
+    try {
+      await write("/preview/" + encodeURIComponent(preview.id), Uint8Array.from(preview.bytes), "image/png");
+      result.previews.push(preview.id);
+    } catch (error) {
+      result.previewErrors.push({ id: preview.id, error: String(error) });
+    }
+  }
+  try {
+    await write("/report", JSON.stringify(result), "application/json");
+    parent.postMessage({ pluginMessage: { type: "reported" } }, "*");
+  } catch (error) {
+    parent.postMessage({ pluginMessage: { type: "report-error", error: String(error) } }, "*");
+  }
+});
+parent.postMessage({ pluginMessage: { type: "ready" } }, "*");
+</script>
