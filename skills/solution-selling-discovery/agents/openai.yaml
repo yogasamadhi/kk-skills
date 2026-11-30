@@ -1,0 +1,4 @@
+interface:
+  display_name: "解决方案销售需求访谈"
+  short_description: "用于企业客户发现访谈，从买方确认的问题追到原因、业务影响和所需能力，再商定验证步骤。"
+  default_prompt: "用 $solution-selling-discovery 为明天的客户访谈准备问题。"

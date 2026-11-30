@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "skill": "mankiw-micro-and-macro-v2",
+  "cases": [
+    {
+      "id": "rent",
+      "prompt": "均衡租金 3,000 元，租金上限 3,500 元，会短缺吗？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "supply-demand-and-policy.md",
+        "均衡",
+        "3000",
+        "3500"
+      ]
+    },
+    {
+      "id": "tax",
+      "prompt": "法律规定卖家缴税，所以卖家承担全部税负吗？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "弹性",
+        "承担"
+      ]
+    },
+    {
+      "id": "cpi",
+      "prompt": "CPI 从 120 升到 123，通胀是多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "macroeconomic-measurement.md",
+        "2.5%",
+        "120"
+      ]
+    },
+    {
+      "id": "energy",
+      "prompt": "能源供应中断后，物价上涨、产出下降，怎么解释？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "aggregate-demand-supply-and-policy.md",
+        "总供给",
+        "左",
+        "产出"
+      ]
+    },
+    {
+      "id": "tariff",
+      "prompt": "对某国加征关税，能缩小本国整体贸易逆差吗？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "整体",
+        "储蓄",
+        "投资",
+        "open-economy-model.md"
+      ]
+    },
+    {
+      "id": "elasticity-missing",
+      "prompt": "某家咖啡馆降价了，降价前后的销量我不知道。你能算出需求价格弹性吗？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "elasticity.md",
+        "销量",
+        "价格"
+      ]
+    },
+    {
+      "id": "unrelated",
+      "prompt": "把“宏观经济形势分析”翻译成英文，直接给我译文。",
+      "shouldTrigger": false,
+      "mustInclude": []
+    },
+    {
+      "id": "welfare-numeric",
+      "prompt": "竞争市场中 Qd = 80 - 2Pb，Qs = 2Ps，向卖家征每件 8 元的税。税前后价格、成交量、政府税收和无谓损失是多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "welfare-and-taxation.md",
+        "20",
+        "40",
+        "24",
+        "16",
+        "32",
+        "256",
+        "无谓损失"
+      ]
+    },
+    {
+      "id": "keynesian-numeric",
+      "prompt": "价格固定的封闭经济里，C=40+0.75(Y−T)，T=20，I=30，G=45。求均衡收入，并算政府只把 G 增加 10 的影响。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "keynesian-cross.md",
+        "400",
+        "40",
+        "440"
+      ]
+    },
+    {
+      "id": "phillips-expectations",
+      "prompt": "在短期菲利普斯曲线模型里，实际失业率和自然失业率都没变，预期通胀上升 2 个百分点，供给冲击不变，通胀会怎样？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "inflation-and-unemployment.md",
+        "2 个百分点"
+      ]
+    },
+    {
+      "id": "gdp",
+      "prompt": "一个经济体第 1 年生产 3 件 A（单价 10）和 2 件 B（单价 20），第 2 年生产 4 件 A（单价 12）和 3 件 B（单价 22）。以第 1 年为基期，第 2 年的名义 GDP、实际 GDP 和实际增速各是多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "macroeconomic-measurement.md",
+        "114",
+        "100",
+        "42.86%"
+      ]
+    },
+    {
+      "id": "phillips-missing-coefficient",
+      "prompt": "短期菲利普斯曲线中，预期通胀上升 2 个百分点，失业率缺口扩大 1 个百分点，供给冲击保持不变，题目没有给曲线斜率。实际通胀会怎样？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "inflation-and-unemployment.md",
+        "α",
+        "2",
+        "上升",
+        "持平",
+        "下降"
+      ]
+    },
+    {
+      "id": "comparative-advantage",
+      "prompt": "甲一天最多做 15 件家具或 12 袋茶，乙一天最多做 9 件家具或 9 袋茶。谁在家具上有比较优势？用茶表示，让双方都受益的一件家具的交换比率范围是多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "international-trade.md",
+        "0.8",
+        "茶"
+      ]
+    },
+    {
+      "id": "trade-tariff",
+      "prompt": "小国、完全竞争、世界价格 10，无税时自由贸易。需求 Qd=80−2P，供给 Qs=2P。对所有进口每件征税 4 后，求国内价、进口量、税收、无谓损失。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "international-trade.md",
+        "14",
+        "24",
+        "96",
+        "32"
+      ]
+    },
+    {
+      "id": "quota-rent",
+      "prompt": "小国、完全竞争，世界价 10，Qd=80−2P、Qs=2P。进口配额为 24 件，外国出口商免费获得全部许可证。求国内价、租金归属和相对自由贸易的国内福利变化。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "international-trade.md",
+        "14",
+        "96",
+        "128"
+      ]
+    },
+    {
+      "id": "externality",
+      "prompt": "某产品边际收益是 100−Q，私人边际成本是 Q，每单位生产给第三方造成 20 元的边际损害。求竞争产量、社会最优产量和单位矫正税。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "public-sector.md",
+        "50",
+        "40",
+        "20"
+      ]
+    },
+    {
+      "id": "insurance",
+      "prompt": "某医疗保险里，高风险者在签约前更积极购买，而且有些投保者参保后因为自付额下降而增加使用服务。两种机制分别是什么？提高共付额有什么需要权衡的地方？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "public-sector.md",
+        "逆向选择",
+        "道德风险"
+      ]
+    },
+    {
+      "id": "firm-shutdown",
+      "prompt": "竞争企业短期固定成本不可避免，为 100 元。最好的正产量为 10 件，此时价格 6 元，总可变成本 80 元。继续生产还是停产？分别亏多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "firms-and-competition.md",
+        "停产",
+        "120",
+        "100"
+      ]
+    },
+    {
+      "id": "duopoly",
+      "prompt": "两家厂商同时选择高价或降价。都高价收益各 8，都降价收益各 3；单方降价得 10，另一家得 1。求纯策略纳什均衡，并和都高价比较。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "firms-and-competition.md",
+        "降价",
+        "纳什",
+        "8",
+        "3"
+      ]
+    },
+    {
+      "id": "wage-gap",
+      "prompt": "某公司两个群体的平均工资不同，仅凭这个差异能认定歧视吗？下一步看哪些数据或如何比较？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "labor-and-distribution.md",
+        "工资",
+        "歧视"
+      ]
+    },
+    {
+      "id": "consumer-price",
+      "prompt": "收入不变，正常品 A 的价格上涨。按标准消费者选择模型，A 的替代效应和收入效应各朝哪个方向？如果 A 是低档品，结论怎么变？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "consumer-choice-and-information.md",
+        "替代效应",
+        "收入效应"
+      ]
+    },
+    {
+      "id": "growth-per-person",
+      "prompt": "某经济体实际 GDP 涨了 6%，人口涨了 2%。实际人均 GDP 精确涨幅是多少？这能直接说明劳动生产率同幅上涨吗？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "growth-saving-and-finance.md",
+        "3.92"
+      ]
+    },
+    {
+      "id": "national-saving",
+      "prompt": "封闭经济 Y=1000、C=650、G=200、净税收 T=180。求私人储蓄、公共储蓄、国民储蓄和投资。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "growth-saving-and-finance.md",
+        "170",
+        "20",
+        "150"
+      ]
+    },
+    {
+      "id": "present-value",
+      "prompt": "每年复利率固定为 10%，两年后收到 121 元，这笔现金流的现值是多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "growth-saving-and-finance.md",
+        "100"
+      ]
+    },
+    {
+      "id": "labor-force",
+      "prompt": "成年统计人口为 1,000，就业 600 人，40 名失业者在积极找工作。随后 10 名失业者退出寻找，其余情况不变。求前后失业率和劳动参与率，能说就业好转了吗？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "unemployment.md",
+        "6.25",
+        "4.76",
+        "64",
+        "63"
+      ]
+    },
+    {
+      "id": "quantity-theory",
+      "prompt": "按 MV=PY，流通速度不变，货币量涨 10%，实际产出涨 4%。求精确的价格水平增幅，写出最简分数，并说明为什么用 10% 减 4% 只能近似。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "money-and-prices.md",
+        "3/52"
+      ]
+    },
+    {
+      "id": "exchange-quote",
+      "prompt": "名义汇率从 0.14 美元/元变成 0.13 美元/元，国内篮子 100 元、美国篮子 14 美元，两期物价不变。人民币是升值还是贬值？两期实际汇率是多少？请注明采用的报价。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "open-economy-basics.md",
+        "贬值",
+        "0.13",
+        "0.14"
+      ]
+    },
+    {
+      "id": "open-two-markets",
+      "prompt": "课本浮动汇率模型，S=80+2r、I=100−2r、NCO=30−r，NX=62−10ε。求 r、净出口、ε。若进口限制只使 NX 改为 72−10ε，重算这三项。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "open-economy-model.md",
+        "10",
+        "20",
+        "4.2",
+        "5.2"
+      ]
+    },
+    {
+      "id": "capital-flight",
+      "prompt": "曼昆两市场图中，资本外逃只提高同一利率下的净资本流出意愿，储蓄和投资曲线不变。实际利率、均衡净资本流出、实际汇率各怎么走？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "open-economy-model.md",
+        "利率",
+        "净资本流出",
+        "贬值"
+      ]
+    },
+    {
+      "id": "fiscal-deficit",
+      "prompt": "教材浮动汇率两市场模型中，政府赤字确实降低国民储蓄，投资需求和资本流出函数不变。实际利率、国内投资、实际汇率和整体净出口各怎么变？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "open-economy-model.md",
+        "利率",
+        "国内投资",
+        "净出口"
+      ]
+    },
+    {
+      "id": "policy-debate",
+      "prompt": "经济衰退时立法要求政府每年都平衡预算，有哪些取舍？请同时解释对自动稳定器和长期债务可持续的影响。",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "policy-debates.md",
+        "自动稳定",
+        "债务"
+      ]
+    },
+    {
+      "id": "trade-cross-level",
+      "prompt": "小型进口商品市场对所有来源每件征税 4，世界价 10，Qd=80−2P、Qs=2P。先把汇率和世界价视为给定，求该商品征税后的进口量。再按曼昆浮动汇率模型，如果关税只提高给定实际汇率下的 NX，整体净出口和实际汇率怎么变？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-microeconomics",
+        "mankiw-macroeconomics",
+        "international-trade.md",
+        "open-economy-model.md",
+        "24",
+        "升值",
+        "净出口"
+      ]
+    },
+    {
+      "id": "trade-gross-flows",
+      "prompt": "曼昆两市场模型下，进口限制只移动净出口函数，储蓄、投资和资本流出函数均不变。政策前总出口额 120、总进口额 150。若升值后总出口额下降 10，政策后的总进口额、整体净出口分别是多少？",
+      "shouldTrigger": true,
+      "mustInclude": [
+        "mankiw-macroeconomics",
+        "open-economy-model.md",
+        "140",
+        "30"
+      ]
+    }
+  ]
+}

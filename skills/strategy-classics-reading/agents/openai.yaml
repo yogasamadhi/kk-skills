@@ -1,0 +1,4 @@
+interface:
+  display_name: "孙子与三十六计比较阅读"
+  short_description: "用于古典兵书文本细读与历史概念比较，厘清《孙子兵法》的篇章论证和《三十六计》的计名、按语与后世类比。"
+  default_prompt: "用 $strategy-classics-reading 判断这句广为流传的话出自哪部书，怎样理解。"

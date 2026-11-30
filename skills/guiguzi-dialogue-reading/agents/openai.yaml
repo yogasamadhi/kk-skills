@@ -1,0 +1,4 @@
+interface:
+  display_name: "鬼谷子言谈细读"
+  short_description: "用于细读《鬼谷子》的捭阖与反应篇，解释开合、观察和验证的关系，并对照现代沟通情境。"
+  default_prompt: "用 $guiguzi-dialogue-reading 用原文依据分析这里应继续问还是收束谈话。"

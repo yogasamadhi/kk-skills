@@ -1,0 +1,4 @@
+interface:
+  display_name: "亲密关系互动分析"
+  short_description: "运用关系科学区分满意、依赖与承诺，分析具体互动的归因和沟通环节，形成可验证的解释。"
+  default_prompt: "用 $intimate-relationships-analysis 帮我分析最近一次关系冲突中的两种解释。"

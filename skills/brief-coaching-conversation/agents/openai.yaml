@@ -1,0 +1,4 @@
+interface:
+  display_name: "焦点解决短程教练"
+  short_description: "用于个人教练会谈，从本次约定、偏好未来和已发生的进展出发，引导当事人选出自己的下一步。"
+  default_prompt: "用 $brief-coaching-conversation 请作为教练，一次问一个问题和我谈这件事。"

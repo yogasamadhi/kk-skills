@@ -1,0 +1,4 @@
+interface:
+  display_name: "报价与让步演练"
+  short_description: "针对已进入报价阶段的谈判，演练开局报价、附条件的让步和收尾确认，识别对方常见招式。"
+  default_prompt: "用 $negotiation-concessions 跟我演练买方要求再降价的这一轮。"

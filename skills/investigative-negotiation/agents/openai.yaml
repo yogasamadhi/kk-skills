@@ -1,0 +1,4 @@
+interface:
+  display_name: "调查式谈判准备"
+  short_description: "在多议题谈判中估算替代方案与保留条件，调查对方约束并设计能创造共同收益的交换方案。"
+  default_prompt: "用 $investigative-negotiation 帮我准备这次合作谈判和关键问题。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "七个习惯行动教练"
+  short_description: "将角色冲突、重要工作被打断或合作僵局映射到七个习惯，选择当周可观察的一项实践。"
+  default_prompt: "用 $seven-habits-practice 安排本周重要但不紧急的工作。"

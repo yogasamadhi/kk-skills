@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场营销方案设计"
+  short_description: "用市场洞察、细分与定位、营销组合和指标追踪，把产品推广需求整理为可验证的营销方案。"
+  default_prompt: "用 $marketing-plan-design 帮我判断新品上市该先卖给谁。"

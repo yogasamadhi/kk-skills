@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRIO 战略分析"
+  short_description: "用于检验企业资源和能力能否形成竞争优势，结合外部环境、竞争替代与组织实施比较战略选择。"
+  default_prompt: "用 $vrio-strategy-review 评估我们认定的竞争优势是否能持续。"

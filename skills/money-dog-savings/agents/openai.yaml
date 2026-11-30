@@ -1,0 +1,4 @@
+interface:
+  display_name: "小狗钱钱储蓄练习"
+  short_description: "把孩子的零用钱愿望转成可计算的储蓄计划，用梦想储蓄罐和成功日记设计一周行动。"
+  default_prompt: "用 $money-dog-savings 把我的一个愿望变成能坚持的储蓄练习。"

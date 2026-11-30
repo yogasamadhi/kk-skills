@@ -1,0 +1,4 @@
+interface:
+  display_name: "PMBOK 第八版项目裁剪"
+  short_description: "用于项目启动、阶段复核与变更讨论，根据价值目标、交付方式和七个绩效域裁剪管理安排。"
+  default_prompt: "用 $pmbok-project-tailoring 帮我为这个项目选择足够的治理和跟踪安排。"

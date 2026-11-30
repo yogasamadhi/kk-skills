@@ -1,0 +1,4 @@
+interface:
+  display_name: "4S 问题解决教练"
+  short_description: "逐步定义与拆解复杂问题、验证方案，并形成可推进的决策建议"
+  default_prompt: "用 $4s-problem-solving 一步步带我分析这个问题：[描述你的实际问题]"

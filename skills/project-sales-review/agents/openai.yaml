@@ -1,0 +1,4 @@
+interface:
+  display_name: "大客户销售现场复盘"
+  short_description: "用于工业品及项目型销售的拜访准备与失单复盘，核对客户角色、信任依据和下一次有效接触。"
+  default_prompt: "用 $project-sales-review 复盘这次客户很热情却没有下文的拜访。"

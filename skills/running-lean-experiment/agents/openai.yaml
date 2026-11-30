@@ -1,0 +1,4 @@
+interface:
+  display_name: "精益画布与风险实验"
+  short_description: "用于商业模式早期验证，把精益画布中的关键假设按风险排序，设计客户访谈或能产生行为证据的实验。"
+  default_prompt: "用 $running-lean-experiment 帮我选出创业想法中应最先验证的一项假设。"

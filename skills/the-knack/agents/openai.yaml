@@ -1,0 +1,4 @@
+interface:
+  display_name: "街头生意经经营决策教练"
+  short_description: "用毛利、账期和现金判断订单取舍，也能分析客户留存、扩张与团队激励"
+  default_prompt: "用 $the-knack 帮我判断这笔要求降价一成、60 天后付款的大订单该怎么谈。"

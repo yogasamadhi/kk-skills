@@ -1,0 +1,4 @@
+interface:
+  display_name: "结构化倾听与回应"
+  short_description: "根据职场对话中的情绪、事实和期待设计澄清问题、回应原话和可核对的下一步。"
+  default_prompt: "用 $structured-listening 把这段抱怨改成能推进工作的回应。"

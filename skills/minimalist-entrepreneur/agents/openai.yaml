@@ -1,0 +1,4 @@
+interface:
+  display_name: "小而美创业试单"
+  short_description: "用于资源有限的独立创业，从熟悉的社群发现重复问题，设计可收费的人工交付并检验能否持续盈利。"
+  default_prompt: "用 $minimalist-entrepreneur 设计一个不先开发完整产品的收费试单。"

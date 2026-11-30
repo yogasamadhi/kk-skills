@@ -1,0 +1,4 @@
+interface:
+  display_name: "正面管教情境练习"
+  short_description: "用于家庭或班级中的反复冲突，结合和善而坚定的界限、鼓励与共同解决问题设计年龄相称的回应。"
+  default_prompt: "用 $positive-discipline-practice 帮我练习在孩子不肯收拾时如何回应。"

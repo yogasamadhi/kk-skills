@@ -1,0 +1,4 @@
+interface:
+  display_name: "管理职能诊断"
+  short_description: "用于团队绩效偏差、管理案例与工作安排，结合计划、组织、领导、控制定位可改动的管理环节。"
+  default_prompt: "用 $management-functions 分析团队本季度为什么没有达到目标。"

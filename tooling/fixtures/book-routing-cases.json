@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "id": "order-cash",
+      "prompt": "我经营一家印刷店。客户把结款从交货当天改到下月，纸厂却要我开工前付 8 万元。我只剩 5 万元能动，期间没有其他收支。要不要接，签约时至少要让多少钱到账？",
+      "expectedSkill": "the-knack"
+    },
+    {
+      "id": "order-rehearsal",
+      "prompt": "我是印刷店老板，账期和底线都算好了。明早采购可能又说「别人都能再降」。请你扮采购，一次跟我谈一轮，让我练习每次让价怎么换到订单量。你先开口。",
+      "expectedSkill": "negotiation-concessions"
+    },
+    {
+      "id": "order-interests",
+      "prompt": "印刷合同卡在交期和账期。对方各部门的限制我还不清楚，我手里还有另一份订单。开会前我该查清哪些事，怎样比较几种打包条件和谈不成的出路？",
+      "expectedSkill": "investigative-negotiation"
+    },
+    {
+      "id": "coach-individual",
+      "prompt": "同事说想把交接做好，却不知道从哪里开始。我约了他做一次一对一教练，希望他自己说出想改变什么、选个小动作。第一句怎么问，又该怎样接下去？",
+      "expectedSkill": "brief-coaching-conversation"
+    },
+    {
+      "id": "coach-team",
+      "prompt": "两个班组想改善交接，周三那次交得特别顺。下班前有二十分钟，我要带大家找出那次哪些做法值得重复，定一个两组都看得见的小实验。怎么主持？",
+      "expectedSkill": "solutions-focus-change"
+    },
+    {
+      "id": "founder-first-sale",
+      "prompt": "我在一个烘焙群待了三年，经常有人找我帮忙排团购单。我一个人做，没预算写软件，想把这项服务先手工卖给第一位顾客。卖什么、怎么交、怎样算值得做下去？",
+      "expectedSkill": "minimalist-entrepreneur"
+    },
+    {
+      "id": "founder-assumption",
+      "prompt": "烘焙团购产品有三个猜想：团长会每周用、店主愿付钱、还能靠转介绍获客。先验证哪个？帮我设计一个两周能看到结果、提前约好放弃标准的测试。",
+      "expectedSkill": "running-lean-experiment"
+    },
+    {
+      "id": "tariff-market",
+      "prompt": "一个小国给所有进口自行车每辆加 5 元税，世界售价不变，国内仍有进口。车主、国内车厂和财政谁受益谁受损？",
+      "expectedSkill": "mankiw-microeconomics"
+    },
+    {
+      "id": "tariff-economy",
+      "prompt": "这个国家想靠进口税缩小全国贸易逆差。假设浮动汇率，国民储蓄和国内投资都没有变化，能实现吗？实际汇率怎么调整？",
+      "expectedSkill": "mankiw-macroeconomics"
+    },
+    {
+      "id": "founder-assumption-paraphrase",
+      "prompt": "我想做宠物寄养的撮合服务，还没弄清楚是主人愿意预订、照顾者愿意接单，还是大家只会围观。手上只够做一次小测试，应该先押哪个猜想，看到什么才继续？",
+      "expectedSkill": "running-lean-experiment"
+    },
+    {
+      "id": "title-in-book-project",
+      "prompt": "《街头生意经》",
+      "expectedSkill": "book-to-skill",
+      "allowedAdditionalSkills": ["the-knack"]
+    },
+    {
+      "id": "plain-translation",
+      "prompt": "把「买方要求延长账期，卖方同意了」译成一句英文，只给译文。",
+      "expectedSkill": null
+    }
+  ]
+}

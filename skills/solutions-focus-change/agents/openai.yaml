@@ -1,0 +1,4 @@
+interface:
+  display_name: "焦点解决团队改进"
+  short_description: "用于团队改进和组织变革，通过期望成果、刻度、有效例外与小步实验推进一个可观察的变化。"
+  default_prompt: "用 $solutions-focus-change 带团队把反复争论的问题做成一项小实验。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "影响力线索分析"
+  short_description: "识别说服请求中的七类影响力线索，核验依据并改写邀请，使对方能知情决定是否接受。"
+  default_prompt: "用 $influence-principles 判断这段邀请依赖哪些说服线索。"

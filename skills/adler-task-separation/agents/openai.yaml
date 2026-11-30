@@ -1,0 +1,4 @@
+interface:
+  display_name: "课题分离与关系复盘"
+  short_description: "用课题分离、横向关系和共同体感觉分析讨好与评价压力，把责任、选择及可提供的帮助说清楚。"
+  default_prompt: "用 $adler-task-separation 分析我因为担心别人失望而答应的这件事。"
