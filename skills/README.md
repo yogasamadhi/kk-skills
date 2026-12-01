@@ -54,7 +54,7 @@
 | [marketing-plan-design](marketing-plan-design/) | 《极简市场营销》 | `9787559646590` | 用市场洞察、细分与定位、营销组合和指标追踪，把产品推广需求整理为可验证的营销方案。 |
 | [solution-selling-discovery](solution-selling-discovery/) | 《新解决方案销售》 | `9787121216145` | 用于企业客户发现访谈，从买方确认的问题追到原因、业务影响和所需能力，再商定验证步骤。 |
 | [project-sales-review](project-sales-review/) | 《销售就是要搞定人》 | `9787538737905` | 用于工业品及项目型销售的拜访准备与失单复盘，核对客户角色、信任依据和下一次有效接触。 |
-| [strategy-classics-reading](strategy-classics-reading/) | 《孙子兵法与三十六计》 | `9787806004432` | 用于古典兵书文本细读与历史概念比较，厘清《孙子兵法》的篇章论证和《三十六计》的计名、按语与后世类比。 |
+| [strategy-classics-reading](strategy-classics-reading/) | 《孙子兵法与三十六计》 | `9787806004432` | 用《孙子兵法》比较战略方向、胜算与代价，用《三十六计》选择推进目标的战术，明确下一步和改换方案的条件。 |
 | [vrio-strategy-review](vrio-strategy-review/) | 《战略管理（原书第 5 版）》 | `9787111570189` | 用于检验企业资源和能力能否形成竞争优势，结合外部环境、竞争替代与组织实施比较战略选择。 |
 | [minimalist-entrepreneur](minimalist-entrepreneur/) | 《小而美：持续盈利的经营法则》 | `9787521749885` | 用于资源有限的独立创业，从熟悉的社群发现重复问题，设计可收费的人工交付并检验能否持续盈利。 |
 | [running-lean-experiment](running-lean-experiment/) | 《精益创业实战》 | `9787115625366` | 用于商业模式早期验证，把精益画布中的关键假设按风险排序，设计客户访谈或能产生行为证据的实验。 |
