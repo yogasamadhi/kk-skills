@@ -1,6 +1,6 @@
 # 本地开发插件
 
-需要 Figma 桌面版、目标文件的编辑权限、Node.js 22.6+ 和能操作桌面应用的 Computer Use。通过 Figma 设计稿的链接打开目标文档，在桌面客户端核对文件 URL 的 key；仅凭文件标题无法区分同名文件。本地插件通常无法读取文件 key，编辑前要同时核对应用中的链接和设计节点定位。
+需要 Figma 桌面版、目标文件的编辑权限和 Node.js 22.6+。通过 Figma 设计稿的链接打开目标文档，在桌面客户端核对文件 URL 的 key，仅凭文件标题无法区分同名文件。本地插件通常无法读取文件 key，编辑前要同时核对应用中的链接和设计节点定位。
 
 ## 建立项目配置
 
@@ -29,6 +29,8 @@
 node --experimental-strip-types <skill-dir>/scripts/run-local.ts <target.json> inspect
 node --experimental-strip-types <skill-dir>/scripts/run-local.ts <target.json> edit <job.js>
 ```
+
+Pi 等没有桌面控制工具的终端客户端可以先在后台启动本地助手，将标准输出和错误输出重定向到临时日志，再读取其中的 `ready` 回执。向用户提供目标文件链接、插件名称和首轮导入所需的 `manifest` 路径，请用户在 Figma 桌面端核对目标并运行插件。用户启动后，读取 `ready` 回执中 `report` 指向的文件和同目录预览图。默认监听时间为 5 分钟，可用 `KK_FIGMA_LOCAL_TIMEOUT_MS` 给手动操作留出时间。超时后按回执缺失处理。
 
 编辑脚本是本机编写、审阅后由插件执行的 JavaScript 函数表达式。脚本有 Figma 声明的 `figma` 和三个任务参数：
 

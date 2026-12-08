@@ -1,0 +1,4 @@
+interface:
+  display_name: "从意外用途发现创新机会"
+  short_description: "调查意外增长和流程里的手工补救，追踪谁使用结果，判断哪项改进值得试做。"
+  default_prompt: "用 $innovation-opportunity-discovery，客户总把我们的值班表改成送货单。怎样判断这是不是值得做的新服务？"

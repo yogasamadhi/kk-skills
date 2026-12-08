@@ -1,0 +1,4 @@
+interface:
+  display_name: "纳瓦尔宝典：专长、杠杆与自由"
+  short_description: "从作品的收益与后续责任判断能否少接活，也梳理等待结果时如何用好已有的空闲。"
+  default_prompt: "用 $naval-leverage-and-freedom 帮我判断：客户想买断我的字库，也提过按授权分成。哪种约定可能让我以后少接定制单？"

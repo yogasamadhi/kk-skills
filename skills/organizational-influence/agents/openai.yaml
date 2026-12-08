@@ -1,4 +1,4 @@
 interface:
-  display_name: "跨部门依赖与影响力"
-  short_description: "用于责任超过正式权限的跨部门任务，分析相互依赖、权力来源与关系基础，设计可信的协作请求。"
-  default_prompt: "用 $organizational-influence 我没有汇报线权力，怎样推动跨部门协作？"
+  display_name: "科特的组织依赖与影响力"
+  short_description: "区分同级、下属和上司掌握的资源与决定权，把协作请求交给能行动的人，为优先级冲突找到裁决人。"
+  default_prompt: "用 $organizational-influence，项目有领导支持，可是我借不到同事的时间。帮我分清谁能排期、谁能裁决，再拟一句请求。"

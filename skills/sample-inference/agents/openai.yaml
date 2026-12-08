@@ -1,0 +1,4 @@
+interface:
+  display_name: "从样本作统计推断"
+  short_description: "核对谁有机会入样，估计比例或均值的区间，解释假设检验和回归预测对实际决定的意义。"
+  default_prompt: "用 $sample-inference，预约功能在两组的使用率分别为 12% 和 15%。要知道差异有多准，还需要什么数据？"

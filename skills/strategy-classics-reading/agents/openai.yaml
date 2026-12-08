@@ -1,4 +1,4 @@
 interface:
-  display_name: "孙子兵法与三十六计：战略与战术分析"
-  short_description: "用《孙子兵法》比较战略方向、胜算与代价，用《三十六计》选择推进目标的战术，明确下一步和改换方案的条件。"
-  default_prompt: "用 $strategy-classics-reading 分析对手降价后我们该跟价还是换客群，选出第一步和换招条件。"
+  display_name: "孙子兵法·三十六计经营决策"
+  short_description: "用中华书局合编本的篇名与计次比较业务方向、履约成本和试探动作，写出何时继续、换招或退出。"
+  default_prompt: "用 $strategy-classics-reading，两条业务线只能保一条。帮我比较投入和放弃的机会，再选一个能验证判断的动作。"

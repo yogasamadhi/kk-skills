@@ -1,4 +1,4 @@
 interface:
   display_name: "书籍技能制作"
-  short_description: "从书名识别版本与方法，生成可独立使用的技能包并用新问题验证"
+  short_description: "按书名制作独立技能包，或复审已有包的方法出处与实际作答"
   default_prompt: "$book-to-skill 《乡土中国》"

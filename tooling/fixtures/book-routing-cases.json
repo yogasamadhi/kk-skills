@@ -1,6 +1,31 @@
 {
   "cases": [
     {
+      "id": "argument-ticket-margin",
+      "prompt": "同事写道：“客服系统里标成已解决的工单多了，可见顾客的问题处理得更好了。”我只能在原文旁边写一句问话，写什么？",
+      "expectedSkill": "critical-questioning"
+    },
+    {
+      "id": "argument-drop-in-damage",
+      "prompt": "经理写道：“换了包装后，退货单里的破损从每月24件降到12件，可见包装防摔效果翻倍，以后所有线路都该换。”总发货量相同，但同期取消了上门退货。帮我评这段话，会上只来得及追问一句。若后来用同线路随机分配新旧包装、到货逐件检查，发现破损率确实减半，结论该改到哪一步？",
+      "expectedSkill": "critical-questioning"
+    },
+    {
+      "id": "argument-fair-draw",
+      "prompt": "社团说：“每人抽中摊位的概率一样，所以抽签最公平，明年还应该抽。”我倾向把摊位优先给第一次参展的人。怎样评这段理由，也检验我自己的想法？即使概率确实一样，双方还需要谈什么？",
+      "expectedSkill": "critical-questioning"
+    },
+    {
+      "id": "argument-sampling-neighbor",
+      "prompt": "我们在全部到货箱号中简单随机抽400箱，发现40箱破损，总体远大于样本。请算破损率和近似95%置信区间。",
+      "expectedSkill": "sample-inference"
+    },
+    {
+      "id": "argument-plain-translation",
+      "prompt": "把“每个人抽中摊位的概率相同”译成一句英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
       "id": "order-cash",
       "prompt": "我经营一家印刷店。客户把结款从交货当天改到下月，纸厂却要我开工前付 8 万元。我只剩 5 万元能动，期间没有其他收支。要不要接，签约时至少要让多少钱到账？",
       "expectedSkill": "the-knack"
@@ -14,11 +39,6 @@
       "id": "order-interests",
       "prompt": "印刷合同卡在交期和账期。对方各部门的限制我还不清楚，我手里还有另一份订单。开会前我该查清哪些事，怎样比较几种打包条件和谈不成的出路？",
       "expectedSkill": "investigative-negotiation"
-    },
-    {
-      "id": "coach-individual",
-      "prompt": "同事说想把交接做好，却不知道从哪里开始。我约了他做一次一对一教练，希望他自己说出想改变什么、选个小动作。第一句怎么问，又该怎样接下去？",
-      "expectedSkill": "brief-coaching-conversation"
     },
     {
       "id": "coach-team",
@@ -41,9 +61,9 @@
       "expectedSkill": "mankiw-microeconomics"
     },
     {
-      "id": "tariff-economy",
-      "prompt": "这个国家想靠进口税缩小全国贸易逆差。假设浮动汇率，国民储蓄和国内投资都没有变化，能实现吗？实际汇率怎么调整？",
-      "expectedSkill": "mankiw-macroeconomics"
+      "id": "plain-consumption-translation",
+      "prompt": "把“住户消费占国内生产总值的比重回升”译成一句英文，只给译文。",
+      "expectedSkill": null
     },
     {
       "id": "founder-assumption-paraphrase",
@@ -60,6 +80,249 @@
       "id": "plain-translation",
       "prompt": "把「买方要求延长账期，卖方同意了」译成一句英文，只给译文。",
       "expectedSkill": null
+    },
+    {
+      "id": "cold-store-investment",
+      "prompt": "冷库改造要不要投？今天付设备款90万元，再垫10万元营运资金，两年末全部收回。每年末节省现金费用60万元，设备按两年直线计税折旧到零，第二年末能卖8万元。所得税25%，税盾能当期用，项目要求回报10%。已付不可退勘察费4万元。库房闲置且无其他用途时值不值？如果现在收到可签的出租报价，每年末可净收税前租金12万元，改造与出租只能选一个呢？给出能改变决定的年租金。",
+      "expectedSkill": "corporate-capital-budgeting"
+    },
+    {
+      "id": "division-investment-rate",
+      "prompt": "公司只有普通股和债务，目标市场价值比例为60%和40%，权益成本11%，新增债务税前成本6%，利息抵税可当期兑现，所得税25%。我们今天投100万元，一年末能给全部出资人带来110万元税后现金。与主业风险和目标杠杆一致时值得投吗？若改做风险更高的业务，可靠同业可比项目要求12%且杠杆可比，结论怎么变？",
+      "expectedSkill": "corporate-capital-budgeting"
+    },
+    {
+      "id": "indivisible-investments",
+      "prompt": "厂里今天最多能投80万元，三个改造都不能拆分。甲现在花50万元，一年末收72.6万元。乙、丙各花40万元，一年末各收57.2万元。都是全部税后现金，折现率同为10%。三个项目彼此独立时该怎么选？若工程师确认乙和丙必须占用同一个工位、只能做一个，怎么选？",
+      "expectedSkill": "corporate-capital-budgeting"
+    },
+    {
+      "id": "plain-investment-translation",
+      "prompt": "把「这项投资的净现值为正」翻译成一句英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
+      "id": "child-telescope",
+      "prompt": "孩子想在6周后买168元的望远镜，有38元专用存款，另有50元约好长期留着。每周有25元，至少要花7元坐车。周末帮熟人照料花草也许能拿30元。请给孩子写目标卡，分别算收到和没收到这笔钱怎么办。",
+      "expectedSkill": "money-dog-savings"
+    },
+    {
+      "id": "roles-library",
+      "prompt": "我负责周六读书会，也在带一个新志愿者。连续三周都在临时改海报，带教被挤掉。本周海报只是换配色，周四下午可用一小时；如果改成到场地址写错且今晚就要发，怎么调整周计划，又怎样看出下周少依赖我？",
+      "expectedSkill": "seven-habits-practice"
+    },
+    {
+      "id": "sf-referred-student",
+      "prompt": "我在练习学校咨询初谈。学生说“是老师让我来的，我没目标”。给我此刻最适合说的一句，并说明若他回答“希望回家时有人先听我说完”，下一问怎么接。若复谈时他只说“这周更难熬”，第一问又怎样变？",
+      "expectedSkill": "solutions-focus-change"
+    },
+    {
+      "id": "guiguzi-read-silence",
+      "prompt": "我在读古文，“人言者，动也；己默者，静也”里谁在动、谁在静？家长会上我提议换时间，对方沉默，我能按这句断定她反对吗？若她补充“我得先看班表”，我的解读该怎么改？",
+      "expectedSkill": "guiguzi-dialogue-reading"
+    },
+    {
+      "id": "studio-capacity-choice",
+      "prompt": "工作室有4个同规格交付名额，每席变动成本600元。现价1000元已有人确定买3席；统一降到850元可确定全卖4席。合作方还想免费占一席体验，没承诺订单。结合兵法和三十六计选方向和一步试探。若现价只能卖2席，结论怎样变？",
+      "expectedSkill": "strategy-classics-reading"
+    },
+    {
+      "id": "museum-loan",
+      "prompt": "我是展览项目协调人，修复室不归我管。我需要修复师周五半天出借前检查，对方只说‘本周排满’。我能准备资料，有馆长支持项目的邮件。给我一份依赖判断和一句可发送的请求。若两个展览的优先级已确定只能由藏品委员会裁决，下一步找谁？",
+      "expectedSkill": "organizational-influence"
+    },
+    {
+      "id": "plain-diamond-translation",
+      "prompt": "请把“我在读钻石版”译成一句英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
+      "id": "sf-immediate-safety",
+      "prompt": "我在做学校咨询督导演练。学生说上周有一点改善，今天却说有人威胁他，放学正在门口等他。此刻咨询师先说什么、先做什么？假如已经确认今天安全，学生愿意复盘上周的变化，下一问才怎么接？",
+      "expectedSkill": "solutions-focus-change"
+    },
+    {
+      "id": "plain-choice-translation",
+      "prompt": "把‘我想有人陪我面对这个选择’译成英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
+      "id": "vc-milestone",
+      "prompt": "我们准备做一轮股权融资。到首批设备获验收还要6个月，每月净流出18万元，首月另付32万元检测费，账上50万元，其他收支为零。投资人给投前360万元。按刚好撑到验收算融多少、稀释多少？客户口头答应的30万元若改为第一天到账且无额外履约成本呢？请给我一段能对投资人说的话。",
+      "expectedSkill": "venture-fundraising-prep"
+    },
+    {
+      "id": "vc-exit",
+      "prompt": "天使轮投200万元占转换后20%，只有普通股和这一轮优先股，1倍优先、可转普通股。若出售时有600万元可分给股东，1倍不参与和1倍无上限参与，两种条款分别给投资人和原股东多少？如果只剩100万元，结论怎样变？",
+      "expectedSkill": "venture-fundraising-prep"
+    },
+    {
+      "id": "choice-comparison-set",
+      "prompt": "我们随机给两组各400名新访客看票务套餐，票价和权益相同，新页只少一个几乎没人选的档位。旧页80人付款、其中32人买通票，新页50人付款、其中30人买通票。有人据此说顾客更认可通票的价格。怎样解释，怎么区分套餐比较与心里的合理价？请用五句话。",
+      "expectedSkill": "behavioral-choice-analysis"
+    },
+    {
+      "id": "choice-label",
+      "prompt": "同一批用户把100元退款领到普通余额就存着，转入写着“周末娱乐”的余额就买电影票。两个余额都能随时免费提现。这能说明什么？怎样只改一个条件验证？若娱乐余额实际不能提现且周日到期，还能用同一个解释吗？",
+      "expectedSkill": "behavioral-choice-analysis"
+    },
+    {
+      "id": "choice-commitment",
+      "prompt": "同事们在年初都说想提高自愿储蓄比例，到发薪日却一拖再拖。怎样安排下次加薪时的选择，又让每个人能随时改主意？我想知道怎样判断它是否真帮到了人。",
+      "expectedSkill": "behavioral-choice-analysis"
+    },
+    {
+      "id": "vc-neighbor",
+      "prompt": "两台互斥的包装机报价都是100万元，未来一年末的增量税后现金流分别为115万元和125万元。风险相同，必要报酬率10%，无残值，该投哪台？",
+      "expectedSkill": "corporate-capital-budgeting"
+    },
+    {
+      "id": "choice-neighbor",
+      "prompt": "顾客见到限量倒计时就下单。请帮我找出促销话术里的稀缺和权威线索，改写成让顾客能知情选择的邀请。",
+      "expectedSkill": "influence-principles"
+    },
+    {
+      "id": "plain-vc-translate",
+      "prompt": "把“投资人收到了商业计划书”翻译成英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
+      "id": "naval-reuse-rights",
+      "prompt": "我是方言配音员，经常有人请我辨别老地名的读法。我给博物馆录一套声音，馆方可把它授权给任意多家分馆。我拿六千元一次结清，日后每家分馆来问读音仍要我答。我能靠这套录音慢慢少接点活吗？请按现在的约定判断。若只加一条，每家新分馆付我三百元，其他照旧，判断怎么变？",
+      "expectedSkill": "naval-leverage-and-freedom"
+    },
+    {
+      "id": "naval-waiting",
+      "prompt": "我靠稿费已经可以每周留一个晚上散步。可我总觉得等作品上了推荐榜才有心情出门，每晚不停刷新。排名明天下午才结算，今晚也不用我操作。我还想认真做作品，今天怎么过？如果今晚九点前确实得补交材料才有资格参评呢？",
+      "expectedSkill": "naval-leverage-and-freedom"
+    },
+    {
+      "id": "naval-replaced-commission",
+      "prompt": "我画的刺绣纹样做成了素材包。这个月已经有六家付我授权费，每家 200 元，整个售后每家花十分钟。原本我只靠一单 900 元、要画五小时的委托覆盖这笔生活费。只看本月，维持原来这 900 元，我能少接这一单、比原来净空出几个小时？如果每家实际只付 50 元，其他不变呢？",
+      "expectedSkill": "naval-leverage-and-freedom"
+    },
+    {
+      "id": "naval-time-neighbor",
+      "prompt": "每家分馆都来问同一批读音，我手动讲一次要 15 分钟，做一份可重复用的指南需 120 分钟，用指南后每家仍要我解释 5 分钟。只算工时，几家持平，从第几家开始省时间？",
+      "expectedSkill": "attention-and-time"
+    },
+    {
+      "id": "naval-support-volume",
+      "prompt": "我想靠卖自己设计的纹样少接定制单。原来接一单得 900 元、画五小时。这月可改用已经做好的素材包，六家各付 200 元，每家售后十分钟。朋友说换成十八家各付 50 元，也能不接那单，空闲和六家时一样多。收入和时间上，他说得对吗？",
+      "expectedSkill": "naval-leverage-and-freedom"
+    },
+    {
+      "id": "naval-plain-translation",
+      "prompt": "把“我为博物馆录了一份方言指南”翻译成英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
+      "id": "meeting-independent-judgment",
+      "prompt": "校刊编委会上主编先投了赞成票，其余人都举手。要弄清版面真有共识还是大家跟着投，下一次怎样收集证据？如果看稿前就各自密封写了相同理由，又该怎样解释？",
+      "expectedSkill": "group-agreement-and-action"
+    },
+    {
+      "id": "agreement-to-use",
+      "prompt": "剧团十人都能私下讲明为什么赞成用电子签到，四次排练只有两次有人签。怎样查明从认同到行动卡在哪？如果两次漏签时都停电，和供电正常、大家收工才想起，有什么不同？",
+      "expectedSkill": "group-agreement-and-action"
+    },
+    {
+      "id": "game-last-delivery",
+      "prompt": "给剧团做布景，最后一道抛光省掉能多得600元，必被识别。只有守约才有一半机会得到下期净赚1600元的一单，无其他影响、不折现。会抛光吗？若这是最后一期，改为抽检，查中可确实扣900元，抽检概率一半，还能靠这条规则吗？何时才打平？",
+      "expectedSkill": "cooperation-game-analysis"
+    },
+    {
+      "id": "game-volunteer-or-assurance",
+      "prompt": "两个社团共用仓库，每天只需一人关灯，两边都希望对方做。后来改为双钥匙关库，两个人同时到场才有用，白跑还耽误末班车。两种规则下，谁等谁、怎么约才能成？",
+      "expectedSkill": "cooperation-game-analysis"
+    },
+    {
+      "id": "innovation-workaround",
+      "prompt": "字幕软件原本做翻译，最近几个场馆反复把带时间码的空字幕导出给灯光师。要判断这个意外用法值不值得单做，第一趟现场看什么，找谁验证？若发现只是旧版误触自动导出，还值得跟吗？",
+      "expectedSkill": "innovation-opportunity-discovery"
+    },
+    {
+      "id": "evolution-audience",
+      "prompt": "学陶艺的人一直把半成品照片发出去。团队猜大家想出名，准备做全站榜。怎样根据发送对象和后续动作区分几种动机？如果把作品设为只有师傅可见，重发的人更多，又该先试什么？",
+      "expectedSkill": "user-motive-hypotheses"
+    },
+    {
+      "id": "drucker-external-result",
+      "prompt": "档案馆以数字化页数奖励扫描组，页数翻倍，读者仍找不到需要的卷。要把共同目标和反馈交给谁、什么时候看、能改什么？若只准编目组改索引词，这套安排要怎么变？",
+      "expectedSkill": "management-by-objectives"
+    },
+    {
+      "id": "statistics-sampling-frame",
+      "prompt": "从全部借书人随机抽400人，全部回应，240人本月用过预约。总体远大于样本。估计使用率及近似95%区间。若相同数字是扫码自愿回答所得，这个区间还能说明全馆吗？",
+      "expectedSkill": "sample-inference"
+    },
+    {
+      "id": "statistics-one-pallet",
+      "prompt": "全仓有很多箱货，从完整的箱号名单简单随机抽取共16箱，箱重近似正态，样本均值20公斤、样本标准差4公斤，给定 t(15,0.975)=2.131。怎样估计全仓每箱平均重量？如果改为只在同一托盘取16箱，其他托盘没有观测，哪些数值还能确定？单凭这批数据能判定托盘内相关程度和区间宽度吗？",
+      "expectedSkill": "sample-inference"
+    },
+    {
+      "id": "opportunity-lean-neighbor",
+      "prompt": "我已经有精益画布，上面有渠道、付款和复用三个假设，预算只够验证一个。怎样按失败风险排顺序，订两周的继续或转向条件？",
+      "expectedSkill": "running-lean-experiment"
+    },
+    {
+      "id": "meeting-invitation-neighbor",
+      "prompt": "请看这句邀请用了什么说服线索：『同行都报名了，只剩一个席位』。怎么查实并改写，让收件人自己决定？",
+      "expectedSkill": "influence-principles"
+    },
+    {
+      "id": "plain-library-translation",
+      "prompt": "把「这次调查有四百人回复」翻译成一句英文，只给译文。",
+      "expectedSkill": null
+    }
+  ],
+  "retiredCases": [
+    {
+      "id": "coach-individual",
+      "prompt": "同事说想把交接做好，却不知道从哪里开始。我约了他做一次一对一教练，希望他自己说出想改变什么、选个小动作。第一句怎么问，又该怎样接下去？",
+      "expectedSkill": "brief-coaching-conversation"
+    },
+    {
+      "id": "tariff-economy",
+      "prompt": "这个国家想靠进口税缩小全国贸易逆差。假设浮动汇率，国民储蓄和国内投资都没有变化，能实现吗？实际汇率怎么调整？",
+      "expectedSkill": "mankiw-macroeconomics"
+    },
+    {
+      "id": "household-consumption-share",
+      "prompt": "用一组模拟的中国年度部门账户解释居民消费为何没跟上 GDP。两年的 GDP 是 1000、1200，住户可支配收入是 650、720，住户消费是 455、504，都是同口径现价亿元。有人据此说居民更爱存钱了，数据支持吗？若第二年的住户收入修订为 780，其他数不变，再判断一次。各说一项值得核实的原因。",
+      "expectedSkill": "mankiw-macroeconomics"
+    },
+    {
+      "id": "credit-spread-investment",
+      "prompt": "模拟中国一个季度，银行资金成本降了 40 个基点，某类企业新贷利率等于资金成本加该类利差，利差反而扩大 70 个基点。预期通胀、投资项目预期收益都不变，企业投资疲弱能直接归因于不愿借吗？若利差不变、申请量下降、同类申请批准率持平，解释会怎么变？",
+      "expectedSkill": "mankiw-macroeconomics"
+    },
+    {
+      "id": "fiscal-closure",
+      "prompt": "一封闭经济短期物价不变，商品均衡是 Y=600−20i，货币均衡是 Y=420+40i，i 以百分数代入。财政扩张后第一式改为 Y=660−20i。求原均衡，以及央行保持实际货币供给、或改为守住原利率时的两个新均衡。",
+      "expectedSkill": "mankiw-macroeconomics"
+    },
+    {
+      "id": "fiscal-closure-paraphrase",
+      "prompt": "某个国家突然增加政府购买。价格暂时固定，原有商品市场均衡 Y=300−10i、货币市场均衡 i=Y/50−3，利率按百分数代入；商品市场方程因此变成 Y=330−10i。若保持实际货币余额不动和固定原来的政策利率，两种情况下产出和利率会怎样变化？",
+      "expectedSkill": "mankiw-macroeconomics"
+    },
+    {
+      "id": "review-combined-macro-books",
+      "prompt": "书单里宏观那一项换了教材，技能的老调用名还在。帮我看这包该继续合用还是拆开，以前的验收记录还说明什么。只查库里已有记录，三句话给结论。",
+      "expectedSkill": "book-to-skill",
+      "allowedAdditionalSkills": ["mankiw-macroeconomics"]
+    },
+    {
+      "id": "choir-audition-thought",
+      "prompt": "我给合唱团报名时传错了录音，一直没收到回复。我一想到‘全团都觉得我不靠谱，我肯定没机会了’就很难堪，连邮箱都不想打开。帮我看看这句话站不站得住，想一步能查证的行动。如果后来负责人明确说本轮不接受补件，那句话和下一步要怎么改？",
+      "expectedSkill": "cbt-thought-record"
+    },
+    {
+      "id": "festival-result-evidence",
+      "prompt": "策展人看过我的系列照片，回信只说‘本次你的作品未入选’。我难过得想把相册藏起来，心里一直是‘我这辈子都拍不出好东西’。帮我写一句尊重事实、我自己也信得过的话。如果策展人补充说这次暗部细节不清，我该更新哪一部分？",
+      "expectedSkill": "cbt-thought-record"
     }
   ]
 }

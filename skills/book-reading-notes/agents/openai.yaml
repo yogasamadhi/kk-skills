@@ -1,0 +1,4 @@
+interface:
+  display_name: "书籍读书笔记"
+  short_description: "按章写或修订读书笔记，串起全书问题，用例子讲清关键判断和原文依据"
+  default_prompt: "用 $book-reading-notes 为这本书写一份供我回顾的笔记。先讲清全书在解决什么问题，再按原书章序，用关键细节说明每章怎样推进理解，并标出能回查的出处。"

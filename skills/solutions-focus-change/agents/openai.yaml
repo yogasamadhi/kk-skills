@@ -1,4 +1,4 @@
 interface:
-  display_name: "焦点解决团队改进"
-  short_description: "用于团队改进和组织变革，通过期望成果、刻度、有效例外与小步实验推进一个可观察的变化。"
-  default_prompt: "用 $solutions-focus-change 带团队把反复争论的问题做成一项小实验。"
+  display_name: "焦点解决短程治疗会谈练习"
+  short_description: "为咨询初谈、复谈和学校转介练习下一问，依据来访者的希望、生活细节和应对经验调整会谈。"
+  default_prompt: "用 $solutions-focus-change，陪我练一次学校转介初谈。我演来访者，请根据我的每次回答只接一句。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "学会提问：检验理由与结论"
+  short_description: "从一段主张中找出会改变判断的假设，用一句可回答的追问检验证据，并收窄或修正结论。"
+  default_prompt: "用 $critical-questioning 检查这段话的理由能支持多强的结论，并帮我挑出最值得追问的一句。"

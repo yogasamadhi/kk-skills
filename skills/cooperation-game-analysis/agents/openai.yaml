@@ -1,0 +1,4 @@
+interface:
+  display_name: "合作困境与履约激励"
+  short_description: "比较各方的最佳回应，计算同伴到场、未来交易或可执行的保证怎样改变合作选择。"
+  default_prompt: "用 $cooperation-game-analysis，两家作坊共同接单，收尾时总有人想省一道工序。怎样算续单或验收能不能约束这次交付？"

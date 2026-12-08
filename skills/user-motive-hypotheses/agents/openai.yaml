@@ -1,0 +1,4 @@
+interface:
+  display_name: "从用户行为检验需求动机"
+  short_description: "从分享对象、回应和后续动作提出竞争解释，用访谈和一次只改一个条件的试用辨别需求。"
+  default_prompt: "用 $user-motive-hypotheses，用户常转发作品进度，有人想得到建议，也有人想被看见。用什么证据能区分？"

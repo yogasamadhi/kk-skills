@@ -1,0 +1,4 @@
+interface:
+  display_name: "创业股权融资准备"
+  short_description: "判断是否适合风投，按里程碑倒算融资额和稀释，准备投资人摘要，比较不同退出情景下的条款分配。"
+  default_prompt: "用 $venture-fundraising-prep，初创公司本轮要融多少才能撑到下个里程碑，按这份投前估值将出让多少股权？"

@@ -13,6 +13,7 @@ const root = process.cwd();
 const cases: SmokeCase[] = [
   { name: "supertools-project-lifecycle", script: "tooling/test-supertools-project-lifecycle.ts", args: [] },
   { name: "usage-window-scheduler", script: "tooling/test-usage-window-scheduler.ts", args: [] },
+  { name: "offpeak-task-scheduler", script: "tooling/test-offpeak-task-scheduler.ts", args: [] },
   { name: "figma-local-design", script: "tooling/test-figma-local-design.ts", args: [] },
   { name: "skill-doctor", script: "skills/skill-doctor/scripts/doctor.ts", args: ["skills", "--json"] },
   { name: "skill-evaluator", script: "skills/skill-evaluator/scripts/evaluate.ts", args: ["--cases", "tooling/fixtures/evaluator-cases.json", "--results", "tooling/fixtures/evaluator-results.json", "--json"] },

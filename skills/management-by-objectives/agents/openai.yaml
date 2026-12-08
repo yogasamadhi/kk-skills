@@ -1,0 +1,4 @@
+interface:
+  display_name: "顾客成果与目标管理"
+  short_description: "将顾客成果落实到各岗位能改变的动作，安排负责人及时获得反馈并复核实际效果。"
+  default_prompt: "用 $management-by-objectives，维修单按期结了，借用者说故障还在。目标怎么定，谁先看到返修记录？"

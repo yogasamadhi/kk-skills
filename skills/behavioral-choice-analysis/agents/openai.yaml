@@ -1,0 +1,4 @@
+interface:
+  display_name: "行为经济学合订本与选择分析"
+  short_description: "用艾瑞里的相对比较和塞勒的参照价格解释套餐选择，检验心理账户、所有权和自愿承诺对实际行为的影响。"
+  default_prompt: "用 $behavioral-choice-analysis，删掉一档几乎没人买的套餐后，高价档销量变了。怎么区分相对比较和参照价格的影响？"

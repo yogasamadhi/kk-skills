@@ -1,4 +1,4 @@
 interface:
   display_name: "认知科学备课复盘"
-  short_description: "用于检查课堂活动是否让学生思考目标概念，结合背景知识、工作记忆限制和迁移设计教学与反馈。"
+  short_description: "检查学生在课堂上实际思考什么，用变式题测试迁移，根据解题过程区分概念误解与计算失误。"
   default_prompt: "用 $cognitive-lesson-design 看看这节课学生最可能记住什么。"
