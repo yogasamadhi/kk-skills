@@ -1,0 +1,4 @@
+interface:
+  display_name: "芒格与巴菲特：股东资本配置"
+  short_description: "检查管理层激励与增量资本回报，估算股东盈余，比较留存、分红和回购对每股价值的影响。"
+  default_prompt: "用 $owner-capital-allocation，请判断这家公司留下利润、分红或回购，哪种更有利于留下的股东。"

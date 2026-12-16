@@ -43,9 +43,11 @@
 | Skill | 原书 | ISBN | 用途 |
 | --- | --- | --- | --- |
 | [money-dog-savings](money-dog-savings/) | 《小狗钱钱》 | `9787521726473` | 和孩子把愿望分成可存的钱、可试的行动和可复查的日期，分开梦想储蓄与长期积累。 |
+| [owner-capital-allocation](owner-capital-allocation/) | 芒格与巴菲特合订本 · 《穷查理宝典》《巴菲特致股东的信》 | `9787521730401`、`9787111592105` | 检查管理层激励与增量资本回报，估算股东盈余，比较留存、分红和回购对每股价值的影响。 |
 | [attention-and-time](attention-and-time/) | 《财富自由之路》 | `9787121320088` | 盘点一周注意力，比较重复答疑和制作指南的工时，算出复用几次能省时间。 |
 | [naval-leverage-and-freedom](naval-leverage-and-freedom/) | 《纳瓦尔宝典：财富与幸福指南》 | `9787521741124` | 比较作品买断与持续授权，辨明收益和责任，看能否少接活；也可梳理如何度过等待结果的空闲。 |
 | [seven-habits-practice](seven-habits-practice/) | 《高效能人士的七个习惯（钻石版）》 | `9787515350622` | 按钻石版的角色周计划安排要事，遇到合作分歧时练习倾听并检验双方都能接受的第三种方案。 |
+| [lynch-company-research](lynch-company-research/) | 《彼得·林奇的成功投资》（珍藏版） | `9787111302490` | 把热销等日常观察追到上市主体和利润贡献，按公司类型挑指标，写下能被下一份财报检验的研究判断。 |
 
 #### 心理学与自助阅读
 
@@ -57,7 +59,7 @@
 
 | Skill | 原书 | ISBN | 用途 |
 | --- | --- | --- | --- |
-| [critical-questioning](critical-questioning/) | 《学会提问》（原书第 12 版） | `9787111680925` | 检查理由与结论之间的假设，追问最能区分不同解释的一项证据，再给出有条件的判断。 |
+| [critical-questioning](critical-questioning/) | 逻辑学合订本 · 《学会提问》《逻辑学导论》 | `9787111680925`、`9787300196923` | 还原理由与结论，用反例或真值表检验演绎推理，检查证据能支持多强的经验判断。 |
 
 ### 沟通
 
@@ -90,7 +92,7 @@
 
 | Skill | 原书 | ISBN | 用途 |
 | --- | --- | --- | --- |
-| [minimalist-entrepreneur](minimalist-entrepreneur/) | 《小而美：持续盈利的经营法则》 | `9787521749885` | 从熟悉的社群选一项可手工交付的首单，约定范围与报价，核算扣除成本后的每小时收入。 |
+| [minimalist-entrepreneur](minimalist-entrepreneur/) | 小而美合订本 · 《小而美：持续盈利的经营法则》《如何开一家小而美的店》 | `9787521749885`、`9787111694908` | 设计手工收费试单，核算签铺前的保本单量、客流和产能，定位从进店到回购的经营问题。 |
 | [running-lean-experiment](running-lean-experiment/) | 《精益创业实战》 | `9787115625366` | 用于商业模式早期验证，把精益画布中的关键假设按风险排序，设计客户访谈或能产生行为证据的实验。 |
 | [4s-problem-solving](4s-problem-solving/) | 《像高手一样解决问题》 | `9787572220418` | 用 4S 方法逐步定义问题、拆解和验证方案，再整理成可落地的决策建议 |
 | [innovation-opportunity-discovery](innovation-opportunity-discovery/) | 《创新与企业家精神》 | `9787111602293` | 调查意外增长和流程里的手工补救，追踪谁使用结果，判断哪项改进值得试做。 |

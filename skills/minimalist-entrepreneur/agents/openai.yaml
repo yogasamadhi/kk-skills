@@ -1,4 +1,4 @@
 interface:
-  display_name: "小而美创业试单"
-  short_description: "从熟悉的社群选一项可手工交付的首单，约定范围与报价，核算扣除成本后的每小时收入。"
-  default_prompt: "用 $minimalist-entrepreneur 设计一个不先开发完整产品的收费试单。"
+  display_name: "小而美：创业试单与开店判断"
+  short_description: "设计手工收费试单，核算签铺前的保本单量、客流和产能，定位从进店到回购的经营问题。"
+  default_prompt: "用 $minimalist-entrepreneur，帮我设计一次收费试卖，再算什么客流和单笔贡献才撑得起这间店。"

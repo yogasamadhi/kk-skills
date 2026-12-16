@@ -1,6 +1,56 @@
 {
   "cases": [
     {
+      "id": "mixed-margins",
+      "prompt": "一间汤铺每月开 20 天，固定支出 11000 元。外送每天 10 单已按月预付，单笔净贡献 8 元，和堂食能独立交付。堂食最多 50 单，单笔净贡献 10 元。按这批外送已确定来算，我要有多大堂食客流才保本？实际每天 43 单，和满负荷分别差多少？帮我判断这个铺位。",
+      "expectedSkill": "minimalist-entrepreneur"
+    },
+    {
+      "id": "quantifier-counterexample",
+      "prompt": "会上有人说：“每个班都推荐过一位学生，就一定有一位学生得到所有班推荐。”请检查量词顺序，画出最小的反例。若名单另显示每个班都推荐了小吴，哪项结论才成立？",
+      "expectedSkill": "critical-questioning"
+    },
+    {
+      "id": "gift-capacity-baseline",
+      "prompt": "工作室只剩两份交付能力，统一售价900元、成本300元。现在一份已付款，另一份空着，客户想免费占这份体验；若后来收到第二份同价确定订单呢？按《孙子兵法·三十六计》决定怎么试探客户，并列出两种情况送与不送的总贡献和代价。",
+      "expectedSkill": "strategy-classics-reading"
+    },
+    {
+      "id": "saving-or-pass-through",
+      "prompt": "我是这家包装厂的股东。厂长的奖金按投产设备数算，销售团队一致说买机器每件能省4元，同行也都能买。若续约时客户要求每件降3元，年销量10万件不变，业主实际一年留下多少？我该找谁、用什么记录独立核实，再拿去和投钱的其他用途比？",
+      "expectedSkill": "owner-capital-allocation"
+    },
+    {
+      "id": "cyclical-research",
+      "prompt": "一家上市纸厂估值只有盈利的5倍，销售员说这是便宜的成长股。纸价刚创新高，现在同行集中扩产，纸厂的存货增幅也快于销量。我在写公司研究笔记，该按哪一类公司查，下一份报表里什么会推翻我的判断？",
+      "expectedSkill": "lynch-company-research"
+    },
+    {
+      "id": "retention-and-repurchase",
+      "prompt": "我是小公司的股东。经理按总净利润增长拿奖，主张利润全留下再回购。今年净利100万、折旧20万，常年维持产能需45万，必要营运资金净增加5万。手头另有超过经营所需的100万现金。含这笔钱的保守股权价值1000万，100万股。若按8元或12.5元回购，哪种让留下的人受益？账上盈利能分多少，经理的指标又漏了什么？",
+      "expectedSkill": "owner-capital-allocation"
+    },
+    {
+      "id": "retail-product-thesis",
+      "prompt": "我在研究一家上市集团，附近一家超市的新品老是缺货。它占集团营业收入3%，所以我写了“销量翻倍，集团净利也会翻倍”。我该怎样查证和改写这条公司研究判断？如果分部已核实这款产品原来贡献集团净利的30%，产品利润翻倍，其余业务净利不变呢？",
+      "expectedSkill": "lynch-company-research"
+    },
+    {
+      "id": "dispatch-logic",
+      "prompt": "仓库说“只要走冷链就贴蓝签，这箱贴蓝签，所以一定走了冷链”。用一个前提真而结论假的情形检验。若再确认只有冷链货才贴蓝签，哪一步判断会改？",
+      "expectedSkill": "critical-questioning"
+    },
+    {
+      "id": "lease-capacity",
+      "prompt": "市集试卖了手作饭团，现在想签店面。每月固定成本18000元，营业25天，每份售价20元、变动成本8元，每位买一份。午市每天最多接待48位，其他时段不营业。若另有每天16份已付费外带且能独立制作交付，签约判断怎么变？",
+      "expectedSkill": "minimalist-entrepreneur"
+    },
+    {
+      "id": "plain-buyback-translation",
+      "prompt": "把“董事会讨论了回购”译成一句英文，只给译文。",
+      "expectedSkill": null
+    },
+    {
       "id": "argument-ticket-margin",
       "prompt": "同事写道：“客服系统里标成已解决的工单多了，可见顾客的问题处理得更好了。”我只能在原文旁边写一句问话，写什么？",
       "expectedSkill": "critical-questioning"
