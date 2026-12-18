@@ -1,4 +1,4 @@
 interface:
   display_name: "彼得·林奇：从产品到公司盈利"
-  short_description: "把热销等日常观察追到上市主体和利润贡献，按公司类型挑指标，写下能被下一份财报检验的研究判断。"
-  default_prompt: "用 $lynch-company-research，帮我把热销产品的线索写成一段能用财报检验的公司研究判断。"
+  short_description: "从热销产品追到集团利润，拆算每股净现金和主业隐含价格，按公司类型复核研究判断。"
+  default_prompt: "用 $lynch-company-research 把这条产品线索写成一段能用财报检验的公司研究判断。"
